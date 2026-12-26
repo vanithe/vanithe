@@ -1,7 +1,8 @@
 # Hi, I'm Michael Foresto
 
 **Technical support and customer experience leader. I build my own tools.**
-Support & CX leader, 20+ years in cybersecurity and SaaS. I build private, local-first Python tools and AI automation. Open to support leadership roles
+20+ years in enterprise technical support, most recently as Director of Support at cybersecurity and SaaS companies.
+These days I write Python apps that keep your data on your own computer and use AI where it actually saves time.
 
 Providence, RI · open to relocation · [LinkedIn](https://www.linkedin.com/in/mforesto/)
 
